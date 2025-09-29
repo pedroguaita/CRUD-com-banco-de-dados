@@ -14,6 +14,7 @@ public class TelaCadastro extends javax.swing.JFrame {
      */
     public TelaCadastro() {
         initComponents();
+        
     }
 
     /**
@@ -101,12 +102,18 @@ public class TelaCadastro extends javax.swing.JFrame {
                     .addComponent(jLabel3)
                     .addComponent(cmb_idioma, javax.swing.GroupLayout.PREFERRED_SIZE, javax.swing.GroupLayout.DEFAULT_SIZE, javax.swing.GroupLayout.PREFERRED_SIZE)
                     .addComponent(btnSalvar))
-                .addContainerGap(42, Short.MAX_VALUE))
+                .addContainerGap(85, Short.MAX_VALUE))
         );
 
         pack();
     }// </editor-fold>//GEN-END:initComponents
-
+    
+    private void limparFormulario(){
+        txt_nome.setText("");
+        btnGrp_sexo.clearSelection();
+        cmb_idioma.setSelectedIndex(0);
+    }
+    
     private void btnSalvarActionPerformed(java.awt.event.ActionEvent evt) {//GEN-FIRST:event_btnSalvarActionPerformed
         // TODO add your handling code here:
         
@@ -138,9 +145,7 @@ public class TelaCadastro extends javax.swing.JFrame {
         JOptionPane.showMessageDialog(this, "Pessoa cadastrada com sucesso!");
         
         //5. Limpar os campos
-        txt_nome.setText("");
-        btnGrp_sexo.clearSelection();
-        cmb_idioma.setSelectedIndex(0);
+        limparFormulario();
     }//GEN-LAST:event_btnSalvarActionPerformed
 
     /**

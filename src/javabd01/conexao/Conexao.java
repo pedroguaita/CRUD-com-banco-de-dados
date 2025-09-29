@@ -18,7 +18,7 @@ import java.sql.SQLException;
 public class Conexao {
     public Connection getConexao(){
         try{
-            Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/escola?useTimezone=true&serverTimezone=UTC", "root",
+            Connection conn = DriverManager.getConnection("jdbc:mysql://localhost:3306/bdaula01?useTimezone=true&serverTimezone=UTC", "root",
             "Scoobyguaita2010");
             System.out.println("Conexão realizada com sucesso!");
             return conn;
